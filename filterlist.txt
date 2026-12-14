@@ -1,3 +1,4 @@
+[Adblock Plus]
 !
 ! Title: Social Media Filters
 ! Description: Liberation from Modern Slavery
